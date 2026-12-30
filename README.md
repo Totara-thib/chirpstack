@@ -141,6 +141,18 @@ By default the above commands will execute the migration commands using the
 PostgresQL database backend. To execute migration commands for the SQLite
 database backend, set the `DATABASE=sqlite` env. variable.
 
+### GitHub Actions
+
+The commits of the actions used by the workflows are recorded in
+`.github/workflows/actions.lock`. After adding an action or changing its
+version, update this file with the
+[gh-actions-lock](https://github.com/github/gh-actions-lock) extension:
+
+```bash
+gh extension install github/gh-actions-lock
+gh actions-lock
+```
+
 ## License
 
 ChirpStack Network Server is distributed under the MIT license. See also
